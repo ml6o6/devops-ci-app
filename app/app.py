@@ -10,7 +10,7 @@ def create_app():
     @application.get("/health")
     def health():
         """Return the result of a basic health check."""
-        return jsonify(status="ok")
+        return jsonify(status="unhealthy")
 
     @application.get("/")
     def index():
